@@ -1,0 +1,16 @@
+.device-frame-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Scale the device to fit within the composition */
+.device-frame-wrapper .device {
+  transform-origin: center center;
+}
+
+/* Ensure the screen image fills properly */
+.device-frame-wrapper .device-screen {
+  object-fit: cover;
+  pointer-events: none;
+}
